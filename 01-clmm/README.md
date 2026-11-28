@@ -8,6 +8,8 @@ Reports are listed newest first by report date or latest follow-up date. The dat
 
 | Module | Auditor | Audit Duration or Date | Reviewed Commit / Scope | Report |
 | --- | --- | --- | --- | --- |
+| CLMM | CertiK | 2026-11-23 | [Reviewed: `a111785ac6`](#certik-clmm-nov-2026) | [PDF](reports/Nov%202026-CLMM%20Audit%20by%20Certik.pdf) |
+| CLMM | MoveBit | 2026-11-03 - 2026-11-19 | [Reviewed: `a111785ac6`](#movebit-clmm-nov-2026) | [PDF](reports/Nov%202026-CLMM%20Audit%20by%20MoveBit.pdf) |
 | CLMM | CertiK | 2026-10-16 | [Reviewed: `ffd7345d8b`](#certik-clmm-2026-10-16) | [PDF](reports/Oct%202026-CLMM%20Audit%20by%20Certik.pdf) |
 | CLMM | MoveBit | 2026-09-11 - 2026-09-14 | [Reviewed: `f7f62b49b7`](#a09) | [PDF](reports/Sep%202026-CLMM%20Audit%20by%20MoveBit.pdf) |
 | CLMM - Upgrade audit | Asymptotic | 2026-06-06 | [cetus_clmm v14](#asym-clmm-upgrade-2026) | [Online report](https://cetus.asymptotic.tech/clmm/upgrade-audit-v13-v14.html) |
@@ -24,6 +26,44 @@ Reports are listed newest first by report date or latest follow-up date. The dat
 A final commit is labeled where the report explicitly identifies it. Otherwise, the reviewed revision or complete revision list is reproduced below. Each report applies to its stated code and scope.
 
 ## Scope and Findings
+
+<a id="certik-clmm-nov-2026"></a>
+### 2026-11-23 - CLMM - CertiK
+
+**Report:** [November 2026 audit](reports/Nov%202026-CLMM%20Audit%20by%20Certik.pdf)
+
+**Scope:** CLMM files listed in the scope appendix, including pool, tick, position, configuration and supporting modules.
+
+**Code revisions recorded in the report:**
+- `390ee5b030de44a782dc0fc6f23061611a92a64b`
+- `bda1995f7f704548c2c3954fa3014dc38c3f4c26`
+- `f7f62b49b74cf4da948c325f210638d73cdefac7`
+- `9e891f278b66295ca741ef0ba8bdde3ae4bb0edd`
+- `a111785ac66e7bd637c9ee3a066b707d5f730cf9`
+
+**Findings:** 28 findings: 21 resolved and 7 acknowledged. All 6 low findings are resolved; 15 informational findings are resolved and 6 acknowledged; the centralization finding is acknowledged.
+
+**Methodology:** Manual review and static analysis.
+
+<a id="movebit-clmm-nov-2026"></a>
+### 2026-11-19 - CLMM - MoveBit
+
+**Report:** [November 2026 audit](reports/Nov%202026-CLMM%20Audit%20by%20MoveBit.pdf)
+
+**Scope:** Optional hierarchical bitmap index in MoveSTL and its CLMM integration, including migration, repair, version and ACL gating, and pool freeze guards. The Files in Scope table also includes IntegerMate and DLMM files.
+
+**Code revisions recorded in the report:**
+- `9e891f278b66295ca741ef0ba8bdde3ae4bb0edd`
+- `f5473d7b27816a20eb76cf54bee3f2ed56fdedf0`
+- `304c93bbb8e27d8b4aa6976ef288cb7a28179792`
+- `01f1745657cb3286d31766cb14995b005de0c24f`
+- `d29a53c2ce4daa5c34750e22fe06cdb3e824c479`
+- `a111785ac66e7bd637c9ee3a066b707d5f730cf9`
+
+**Findings:** 5 findings: 4 informational findings fixed and 1 minor finding acknowledged.
+
+**Methodology:** Architecture review, unit testing and manual review.
+
 
 <a id="certik-clmm-2026-10-16"></a>
 ### 2026-10-16 - CLMM - CertiK
