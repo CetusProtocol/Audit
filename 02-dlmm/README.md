@@ -8,6 +8,8 @@ Reports are listed newest first by report date or latest follow-up date. The dat
 
 | Module | Auditor | Audit Duration or Date | Reviewed Commit / Scope | Report |
 | --- | --- | --- | --- | --- |
+| DLMM | CertiK | 2026-11-27 | [Reviewed: `3e2b19e4fe`](#certik-dlmm-nov-2026) | [PDF](reports/Nov%202026-DLMM%20Audit%20by%20Certik.pdf) |
+| DLMM | MoveBit | 2026-11-03 - 2026-11-19 | [Reviewed: `c6fa2323eb`](#movebit-dlmm-nov-2026) | [PDF](reports/Nov%202026-DLMM%20Audit%20by%20MoveBit.pdf) |
 | DLMM | CertiK | 2026-10-16 | [Reviewed: `4f6e1fd913`](#certik-dlmm-2026-10-16) | [PDF](reports/Oct%202026-DLMM%20Audit%20by%20Certik.pdf) |
 | DLMM - Upgrade audit | Asymptotic | 2026-06-06 | [cetus_dlmm v9](#asym-dlmm-upgrade-2026) | [Online report](https://cetus.asymptotic.tech/dlmm/upgrade-audit-v8-v9.html) |
 | DLMM - Manual audit | Asymptotic | 2026-01-15 | [cetus_dlmm and dlmm_router; linked by the project index](#asym-dlmm-manual-2026) | [Online report](https://info.asymptotic.tech/Cetus-DLMM-Audit-Report-294159bbd66d8039a322f6fd936b66b8) |
@@ -19,6 +21,60 @@ Reports are listed newest first by report date or latest follow-up date. The dat
 A final commit is labeled where the report explicitly identifies it. Otherwise, the reviewed revision or complete revision list is reproduced below. Each report applies to its stated code and scope.
 
 ## Scope and Findings
+
+<a id="certik-dlmm-nov-2026"></a>
+### 2026-11-27 - DLMM - CertiK
+
+**Report:** [November 2026 audit](reports/Nov%202026-DLMM%20Audit%20by%20Certik.pdf)
+
+**Scope:** DLMM contracts listed in the scope appendix, covering pool and bin accounting, liquidity, positions, rewards and supporting modules.
+
+**Code revisions recorded in the report:**
+- `57ba7dc0c7471d99e911202bb68762373c8e79f4`
+- `160846ec4eb36bd5b9db416c015069a8c7d7e759`
+- `f442ca0db0bd8c0e502029831fe3a1a2e960d038`
+- `80530ae53d162e4da26aeb665de305e17fb7768e`
+- `098cf12dcf1a499362592e7faf1c84473313d936`
+- `4acdcb59b3ca08981c035459cc4de787a783d6b0`
+- `bdd18518b29fb17e55b33566ebd90f18e243c44f`
+- `abf32f00e8ff039833f0a4da9110d75ce21c05aa`
+- `81af9930a0341a689b71dea6c39bad0a3997b08d`
+- `cd0c803861e569be4a50defba26ca9d10725272c`
+- `d1037ffc7ff7ffd314411d1a723aab0e2551d290`
+- `324397b6df2d2af9444024482890d0bcf6fdb706`
+- `741b9240616961549305c56074de9e467fdfd270`
+- `2fba63d1dddbdd89cb9b59241af7d2f077544f6f`
+- `0bf9b507c40c3c91c080354d1528053d8d1befb6`
+- `f317a94e34ebe558226027543884ec27a9b81285`
+- `4f6e1fd913b1439ad6bcf903ee8ca8a12694238b`
+- `1036b1168982d841395fd4ddc4499ea79094cb42`
+- `6a465d46d953aef2983b9390ce7a560212b61d7e`
+- `1cf62b46f18934f879c8313d465713c8b6c3cda0`
+- `3e2b19e4fe9e96c756f69c4c634417b452cfcc78`
+
+**Findings:** 52 findings: 39 resolved and 13 acknowledged. Both high findings are resolved; 2 medium findings are resolved and 1 acknowledged; 16 low findings are resolved and 4 acknowledged; 19 informational findings are resolved and 7 acknowledged; the centralization finding is acknowledged. CED-10 (Reward Manager Is Public By Default) is classified as medium and acknowledged in the revised report.
+
+**Methodology:** Manual review and static analysis.
+
+<a id="movebit-dlmm-nov-2026"></a>
+### 2026-11-19 - DLMM - MoveBit
+
+**Report:** [November 2026 audit](reports/Nov%202026-DLMM%20Audit%20by%20MoveBit.pdf)
+
+**Scope:** DLMM v11 integration of the optional hierarchical bitmap index in vendored MoveSTL and the additional pull-request review identified in Project Information.
+
+**Code revisions recorded in the report:**
+- `1cf62b46f18934f879c8313d465713c8b6c3cda0`
+- `989061bb9474984d508b4e7a7981dd6d79142173`
+- `695159cafe6e75d3885cabda5169204e9992fe3e`
+- `3ab661c7a8ab91533f0703edc80b4fe4c9fac05e`
+- `0e16e8d8132fdd18172c1074bbece32a98be7c6e`
+- `c6fa2323ebf5fb63968883a58ec76d7662229fbc`
+
+**Findings:** 4 acknowledged findings: 1 medium, 2 minor and 1 informational.
+
+**Methodology:** Architecture review, unit testing and manual review.
+
 
 <a id="certik-dlmm-2026-10-16"></a>
 ### 2026-10-16 - DLMM - CertiK
